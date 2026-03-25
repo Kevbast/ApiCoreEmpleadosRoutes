@@ -43,7 +43,7 @@ namespace ApiCoreEmpleadosRoutes.Controllers
 
         [HttpGet]
         [Route("[action]/{salario}/{iddepartamento}")]//si usamos params se tiene que llamar igual y nada de mayúsculas!!
-        public async Task<ActionResult<List<Empleado>>> EmpleadosByOficio(int salario,int iddepartamento)
+        public async Task<ActionResult<List<Empleado>>> EmpleadosSalario(int salario,int iddepartamento)
         {
             return await this.repo.GetEmpleadosSalarioDepartamentoAsync(salario,iddepartamento);
         }
